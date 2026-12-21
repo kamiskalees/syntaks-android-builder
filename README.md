@@ -32,8 +32,8 @@ A lightweight, open-source Windows/cross-platform desktop utility to wrap any we
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/android-web-apk-builder.git
-cd android-web-apk-builder
+git clone https://github.com/kamiskalees/syntaks-android-builder.git
+cd syntaks-android-builder
 
 # 2. Install Python dependencies
 pip install -r requirements.txt
